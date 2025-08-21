@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Distributed Order Processing System": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
